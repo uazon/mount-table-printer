@@ -1,0 +1,9 @@
+[package]
+name = "mount-table-printer"
+version = "0.1.0"
+edition = "2021"
+authors = ["uazon"]
+license = "MIT"
+description = "Print mounted filesystems filtered by type and options"
+
+[dependencies]
